@@ -4,6 +4,8 @@
 
 **© 2026 Atharv Shinde. All Rights Reserved.**
 
+[![Live Demo](https://img.shields.io/badge/View_Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ecopredict-ai.vercel.app/)
+
 ---
 
 ## 🚀 Project Overview
