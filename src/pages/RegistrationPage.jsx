@@ -4,7 +4,7 @@ import { UserPlus } from 'lucide-react';
 
 export default function RegistrationPage() {
   return (
-    <div className="max-w-md mx-auto mt-12 bg-white p-8 rounded-xl shadow-lg border border-slate-100">
+    <div className="max-w-md mx-auto mt-8 md:mt-12 bg-white p-6 md:p-8 rounded-xl shadow-lg border border-slate-100 w-full">
       <div className="text-center mb-8">
         <div className="bg-emerald-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4">
           <UserPlus className="text-emerald-600" />
@@ -12,7 +12,7 @@ export default function RegistrationPage() {
         <h2 className="text-2xl font-bold text-slate-800">Create an Account</h2>
         <p className="text-slate-500 text-sm mt-1">Join EcoPredict AI today</p>
       </div>
-      <form className="space-y-4">
+      <form className="space-y-4 w-full">
         <div>
           <label className="block text-sm font-medium text-slate-700 mb-1">Full Name</label>
           <input type="text" placeholder="John Doe" className="w-full p-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-emerald-500 outline-none transition-all" required />
