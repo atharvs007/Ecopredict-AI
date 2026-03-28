@@ -18,7 +18,7 @@ export default function PredictionPage() {
           <h3 className="text-slate-400 font-medium flex items-center gap-2 text-sm md:text-lg mb-1 md:mb-2">
             <Calendar size={18} className="text-blue-400 md:w-5 md:h-5" /> Forecasted Monthly Bill
           </h3>
-          <h1 className="text-5xl md:text-6xl font-bold text-emerald-400 tracking-tight">$142.50</h1>
+          <h1 className="text-5xl md:text-6xl font-bold text-emerald-400 tracking-tight">₹142.50</h1>
         </div>
         
         <div className="text-left md:text-right relative z-10 w-full md:w-auto p-4 bg-slate-900/50 rounded-xl">
